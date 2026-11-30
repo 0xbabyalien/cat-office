@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cat Office</title>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="topbar">
+        <header>
+          <h1>CAT OFFICE</h1>
+          <p data-i18n="subtitle"></p>
+        </header>
+        <div class="lang" id="lang" role="group" aria-label="Language"></div>
+      </div>
+      <nav class="tabs" id="tabs">
+        <button class="chip on" data-tab="office" data-i18n="tab.office"></button>
+        <button class="chip" data-tab="tokens" data-i18n="tab.tokens"></button>
+        <button class="chip" data-tab="debug" data-i18n="tab.debug"></button>
+      </nav>
+      <main id="panel-office" class="panel">
+        <div class="scene-wrap">
+          <div id="scene" class="scene"></div>
+          <div id="popup"></div>
+        </div>
+        <div class="legend">
+          <span><i style="background:#3ecf8e"></i><span data-i18n="legend.working"></span></span>
+          <span><i style="background:#e5b95c"></i><span data-i18n="legend.idle"></span></span>
+          <span><i style="background:#6db3ec"></i><span data-i18n="legend.scheduled"></span></span>
+          <span data-i18n="legend.hint"></span>
+        </div>
+        <div id="live" class="live"></div>
+        <ul id="feed" class="feed"></ul>
+        <div id="filters" class="filters"></div>
+        <div id="grid" class="grid"></div>
+      </main>
+      <main id="panel-tokens" class="panel" hidden><div id="tokens"></div></main>
+      <main id="panel-debug" class="panel" hidden><div id="debug"></div></main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
