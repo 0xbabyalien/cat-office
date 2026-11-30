@@ -6,7 +6,6 @@ A 3D voxel-cat virtual office built with **Vite** and **Three.js** to visualize 
 
 ![Cat Office 3D Virtual Workspace](docs/preview.png)
 
-> Add a screenshot of the running interface at `docs/preview.png` (or update the path above) to display a live preview on GitHub.
 
 ## Features
 
